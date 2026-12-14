@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0618"/><stop offset=".55" stop-color="#1b0f38"/><stop offset="1" stop-color="#07040f"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f0fa"/><stop offset="1" stop-color="#9d94c4"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".55"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<circle cx="880" cy="330" r="340" fill="url(#glow)"/>
+<g stroke="#3b2a6e" stroke-width="1" opacity=".55">
+<path d="M0 120H1280M0 240H1280M0 360H1280M0 480H1280M0 600H1280"/>
+<path d="M160 0V720M320 0V720M480 0V720M640 0V720M800 0V720M960 0V720M1120 0V720"/>
+</g>
+<g stroke-width="5">
+<g stroke="#c4b5fd"><path d="M120 470V330"/><rect x="98" y="380" width="44" height="70" fill="#7c3aed" stroke="none"/></g>
+<g stroke="#e9e6f7"><path d="M205 430V280"/><rect x="183" y="320" width="44" height="80" fill="url(#silver)" stroke="none"/></g>
+<g stroke="#c4b5fd"><path d="M290 460V300"/><rect x="268" y="350" width="44" height="75" fill="#5b21b6" stroke="none"/></g>
+<g stroke="#e9e6f7"><path d="M375 390V230"/><rect x="353" y="270" width="44" height="85" fill="url(#silver)" stroke="none"/></g>
+<g stroke="#c4b5fd"><path d="M460 410V250"/><rect x="438" y="300" width="44" height="70" fill="#7c3aed" stroke="none"/></g>
+<g stroke="#e9e6f7"><path d="M545 340V180"/><rect x="523" y="215" width="44" height="90" fill="url(#silver)" stroke="none"/></g>
+</g>
+<path d="M90 500 L240 420 L390 450 L560 300 L700 330" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
+<g fill="#ddd6fe"><circle cx="240" cy="420" r="7"/><circle cx="390" cy="450" r="7"/><circle cx="560" cy="300" r="7"/></g>
+<path d="M880 130 L1060 200 V380 C1060 500 985 570 880 620 C775 570 700 500 700 380 V200 Z" fill="rgba(124,58,237,.14)" stroke="url(#silver)" stroke-width="10" stroke-linejoin="round"/>
+<path d="M880 175 L1015 228 V378 C1015 472 955 528 880 568 C805 528 745 472 745 378 V228 Z" fill="none" stroke="#8b5cf6" stroke-width="3" opacity=".8"/>
+<g>
+<ellipse cx="880" cy="455" rx="95" ry="24" fill="#2a1a52" stroke="url(#silver)" stroke-width="5"/>
+<ellipse cx="880" cy="425" rx="95" ry="24" fill="#3b2470" stroke="url(#silver)" stroke-width="5"/>
+<ellipse cx="880" cy="395" rx="95" ry="24" fill="#4c2f8f" stroke="url(#silver)" stroke-width="5"/>
+<ellipse cx="880" cy="365" rx="95" ry="24" fill="#6d4fc2" stroke="#f2f0fa" stroke-width="5"/>
+</g>
+<rect y="640" width="1280" height="80" fill="#05030c" opacity=".65"/>
+</svg>
